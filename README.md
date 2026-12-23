@@ -6,12 +6,12 @@
 
 Bounty: https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27
 
-A deterministic Python program that writes one classic fast-food cheeseburger
-recipe, in a single line of at most 160 characters, to `entry.txt`.
+A deterministic Python program that writes one classic smash cheeseburger
+recipe, in a single line of exactly 160 characters, to `entry.txt`.
 
 ## Entry line (160 characters)
 
-> Toast soft plain bun; sear 45g thin beef patty 1m/side, salt & pepper; melt 1 American cheese slice; 2 pickles, 5g diced onion, 5g ketchup, 2g mustard; wrap 1m.
+> Toast potato bun; smash 80g beef thin on hot steel, salt & pepper, crust 90s; flip, drape American cheese, steam 20s; pickles, onion, ketchup, mustard; wrap 1m.
 
 ## Run
 

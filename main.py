@@ -5,9 +5,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "Toast soft plain bun; sear 45g thin beef patty 1m/side, salt & pepper; "
-    "melt 1 American cheese slice; 2 pickles, 5g diced onion, 5g ketchup, "
-    "2g mustard; wrap 1m."
+    "Toast potato bun; smash 80g beef thin on hot steel, salt & pepper, "
+    "crust 90s; flip, drape American cheese, steam 20s; pickles, onion, "
+    "ketchup, mustard; wrap 1m."
 )
 
 
